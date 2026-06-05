@@ -1,8 +1,8 @@
 package com.ffucks.kdtree
 
-import org.scalatest.funsuite.AnyFunSuite
+/*import org.scalatest.funsuite.AnyFunSuite
 
-/*class KDTreeTest extends AnyFunSuite {
+class KDTreeTest extends AnyFunSuite {
 
     val points = Seq(
         Point(Vector(2, 3)),
